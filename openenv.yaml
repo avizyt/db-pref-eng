@@ -1,0 +1,17 @@
+# openenv.yaml
+name: "db_perf_engineer"
+version: "1.0.0"
+description: "A real-world environment for training DBAs to optimize PostgreSQL performance."
+tags: ["database", "postgresql", "optimization", "real-world"]
+author: "Avijit Biswas"
+entry_point: "server.app:app"
+task_levels:
+  - id: 1
+    difficulty: "easy"
+    description: "Single table index optimization"
+  - id: 2
+    difficulty: "medium"
+    description: "Join optimization with foreign key indexes"
+  - id: 3
+    difficulty: "hard"
+    description: "Complex query refactoring (CTEs/Joins)"

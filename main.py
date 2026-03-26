@@ -1,6 +1,9 @@
-def main():
-    print("Hello from round-1!")
+# main.py
+from fastapi import FastAPI
+
+app = FastAPI()
 
 
-if __name__ == "__main__":
-    main()
+@app.get("/")
+def read_root():
+    return {"Hello": "World"}
